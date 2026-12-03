@@ -21,7 +21,7 @@ Desenvolvo sistemas web full-stack com **.NET/C# e React/TypeScript**, APIs REST
 ## 💼 Experiência Profissional
 
 ### Engenheiro de Software Trainee (Full-Stack) — TIVIT
-**Agosto de 2025 – Atual**
+**Outubro de 2025 – Atual**
 
 - Desenvolvimento de sistemas web utilizando .NET, React, Blazor, TypeScript e JavaScript
 - Levantamento e entendimento de requisitos junto aos clientes
