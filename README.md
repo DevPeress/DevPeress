@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou Fabrício Peres
 
-**Engenheiro de Software Trainee (Full-Stack) na TIVIT** | .NET · React · IA Aplicada
+**Engenheiro de Software Trainee (Full-Stack) na TIVIT** | .NET · React 
 
 Desenvolvo sistemas web full-stack com **.NET/C# e React/TypeScript**, APIs REST seguras e, mais recentemente, **agentes de IA com LangChain/LangGraph** integrados a aplicações reais.
 
